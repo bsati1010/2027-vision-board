@@ -1,0 +1,319 @@
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --pink: #edc4da;
+    --yellow: #fff7d6;
+    --cream: #fffced;
+    --rose: #a35b80;
+    --dark-rose: #874364;
+    --light-yellow: #fffbe0;
+}
+
+body {
+    margin: 0;
+    background: linear-gradient(
+        135deg,
+        #fff9e5,
+        #fff7d6,
+        #fff9e5
+    );
+    background-attachment: fixed;
+    color: var(--rose);
+    font-family: Georgia, serif;
+}
+
+/* HEADER */
+
+header {
+    text-align: center;
+    padding: 45px 20px 30px;
+}
+
+.eyebrow {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: var(--rose);
+}
+
+h1 {
+    font-size: clamp(36px, 6vw, 72px);
+    font-weight: normal;
+    letter-spacing: -2px;
+    margin: 15px 0;
+    color: var(--rose);
+}
+
+.subtitle {
+    font-style: italic;
+    font-size: 17px;
+}
+
+/* MAIN GRID LAYOUT */
+
+.vision-board {
+    display: grid;
+    grid-template-columns: 1fr 1.65fr 1fr;
+    grid-template-areas:
+        "hiking career academics"
+        "friends calendar faith"
+        "fitness family selfcare";
+
+    align-items: center;
+    gap: 30px;
+    max-width: 1150px;
+    margin: auto;
+    padding: 25px 40px;
+}
+
+/* CENTRAL CALENDAR */
+
+.calendar {
+    grid-area: calendar;
+    background: var(--cream);
+    padding: 20px;
+    text-align: center;
+    border: 2px solid var(--pink);
+    border-radius: 6px;
+    box-shadow: 0 8px 25px #b76c9120;
+    min-width: 0;
+}
+
+.calendar h2 {
+    font-size: 25px;
+    font-weight: normal;
+    margin: 12px 0;
+    color: var(--rose);
+}
+
+.calendar-picture {
+    display: block;
+    padding: 0;
+    width: 100%;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.calendar-picture img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.calendar-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.calendar-controls button {
+    background: var(--pink);
+    border: none;
+    color: var(--dark-rose);
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.calendar-controls button:hover {
+    background: #e4b3ce;
+}
+
+#monthCounter {
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+#monthIntention {
+    font-style: italic;
+    font-size: 15px;
+    line-height: 1.7;
+    color: var(--rose);
+}
+
+.current-month {
+    background: transparent;
+    border: none;
+    color: var(--rose);
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: 11px;
+}
+
+/* EIGHT PINK VISION BOARDS */
+
+.vision-card {
+    position: relative;
+    background: linear-gradient(
+        145deg,
+        #f2d3e4,
+        #edc4da
+    );
+    padding: 12px 12px 18px;
+    border: 1px solid #f8e4ef;
+    border-radius: 4px;
+    box-shadow: 3px 6px 18px #b76c9120;
+    text-align: center;
+    min-width: 0;
+    transform: rotate(var(--rotation, 0deg));
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+/* SCRAPBOOK TAPE */
+
+.vision-card::before {
+    content: "";
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%) rotate(-3deg);
+    width: 75px;
+    height: 24px;
+    background: #fff7d6b3;
+    border-left: 1px dashed white;
+    border-right: 1px dashed white;
+    pointer-events: none;
+}
+
+.vision-card:hover,
+.vision-card:focus-within {
+    transform: rotate(0deg) translateY(-5px);
+    box-shadow: 5px 12px 25px #b76c9130;
+    z-index: 2;
+}
+
+/* PHOTOGRAPHS */
+
+.photo-frame {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: none;
+    overflow: hidden;
+    background: var(--cream);
+    cursor: pointer;
+}
+
+.vision-photo {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+/* CARD TITLES */
+
+.vision-card h2 {
+    color: var(--light-yellow);
+    font-weight: bold;
+    font-size: 22px;
+    margin: 12px 0 6px;
+    text-shadow: 0 1px 3px var(--dark-rose);
+}
+
+.photo-hint {
+    font-family: Arial, sans-serif;
+    color: var(--dark-rose);
+    font-size: 10px;
+    margin: 5px 0 12px;
+}
+
+/* AFFIRMATION BUTTONS */
+
+.affirmation-button {
+    background: var(--yellow);
+    border: 1px solid var(--cream);
+    border-radius: 30px;
+    padding: 8px 14px;
+    font-family: Georgia, serif;
+    color: var(--rose);
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.affirmation-button:hover {
+    background: var(--cream);
+    box-shadow: 0 3px 10px #b76c9120;
+}
+
+.affirmation-text {
+    background: var(--yellow);
+    color: var(--dark-rose);
+    padding: 12px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-style: italic;
+    line-height: 1.7;
+}
+
+.affirmation-text:empty {
+    display: none;
+}
+
+button:focus-visible {
+    outline: 2px solid var(--dark-rose);
+    outline-offset: 4px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 45px 20px;
+    color: var(--rose);
+}
+
+footer p {
+    font-size: 22px;
+    font-style: italic;
+}
+
+footer span {
+    font-size: 12px;
+}
+
+/* MOBILE LAYOUT */
+
+@media (max-width: 750px) {
+    .vision-board {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "calendar calendar"
+            "hiking career"
+            "academics friends"
+            "faith family"
+            "fitness selfcare";
+        padding: 20px;
+        gap: 22px;
+    }
+
+    .calendar {
+        max-width: 450px;
+        width: 100%;
+        justify-self: center;
+    }
+
+    .vision-card {
+        transform: none;
+    }
+
+    .vision-card h2 {
+        font-size: 18px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+    }
+}
+
