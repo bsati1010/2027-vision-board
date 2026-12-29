@@ -220,7 +220,7 @@ const monthlyIntentions = [
 
     "Grow as a data professional, learn from the people around me, and turn new colleagues into meaningful connections.",
 
-    "A little prayer for a new semester, fresh beginnings, new classes, and another chapter at IU.",
+    "A little prayer for a new semester, fresh beginnings, new classes, and celebrating my baby brother’s birthday.",
 
     "Hiking, camping, picnics, and spontaneous plans with friends — making the most of the new semester.",
 
