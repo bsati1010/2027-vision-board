@@ -3,7 +3,6 @@
                   "download (21).jpg",
                   "download (22).jpg",
                   "download (23).jpg",
-                  "_protector of the canopy_.jpg",
                   "🪬🤍.jpg"
               ],
     "months":  [
