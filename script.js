@@ -236,7 +236,7 @@ let currentMonthIndex = 0;
 function updateCalendar() {
 
     document.getElementById("monthImage").src =
-        `images/months/${currentMonthIndex + 1}.png`;
+        `images/months/${currentMonthIndex + 1}.png?v=2`;
 
     document.getElementById("monthImage").alt =
         months[currentMonthIndex] + " vision collage";
